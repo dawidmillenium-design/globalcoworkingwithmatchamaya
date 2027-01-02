@@ -1,0 +1,119 @@
+/* Phase 33 directory pilot. This stylesheet is loaded by the index and nine
+   regional hubs only; individual story pages retain their existing design. */
+.phase33-directory {
+  --dir-ink: #17392e;
+  --dir-secondary: #365849;
+  --dir-accent: #065944;
+  --dir-accent-strong: #18543c;
+  --dir-surface: #fffef8;
+  --dir-card: #ffffff;
+  --dir-soft: #edf5e9;
+  --dir-border: #a9c4a9;
+  --dir-focus: #145746;
+  --dir-radius: 14px;
+  --dir-gap: clamp(.75rem, 2vw, 1.25rem);
+  box-sizing: border-box;
+  max-width: none;
+  min-width: 0;
+  margin: 0 auto;
+  padding: clamp(.75rem, 3vw, 2.2rem) clamp(.75rem, 4vw, 2rem) clamp(2rem, 6vw, 4rem);
+  color: var(--dir-ink);
+  background: var(--dir-surface);
+  font: 1rem/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow-wrap: anywhere;
+}
+.phase33-directory *, .phase33-directory *::before, .phase33-directory *::after { box-sizing: inherit; }
+.phase33-directory .container, .phase33-region main, .phase33-region > .phase31-breadcrumb { width: min(100%, 72rem); max-width: 72rem; margin-inline: auto; }
+.phase33-directory a { text-decoration-thickness: .08em; text-underline-offset: .18em; color: var(--dir-accent); }
+.phase33-directory a:focus-visible, .phase33-directory input:focus-visible, .phase33-directory [tabindex="-1"]:focus-visible { outline: 3px solid var(--dir-focus); outline-offset: 4px; }
+.phase33-skip { position: absolute; left: .75rem; top: .75rem; z-index: 10; padding: .75rem 1rem; background: var(--dir-card); border: 2px solid var(--dir-focus); border-radius: .5rem; transform: translateY(-200%); }
+.phase33-skip:focus { transform: none; }
+.phase33-directory .phase33-arrival {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+  gap: clamp(1rem, 3vw, 2.5rem);
+  align-items: center;
+  min-width: 0;
+  text-align: left;
+  padding: clamp(1rem, 3.5vw, 2.4rem);
+  border: 1px solid var(--dir-border);
+  background: var(--dir-soft);
+  border-radius: clamp(.75rem, 2vw, 1.5rem);
+  margin: 0 0 var(--dir-gap);
+}
+.phase33-intro { min-width: 0; }
+.phase33-kicker { margin: 0 0 .6rem; color: var(--dir-accent-strong); font-size: .78rem; font-weight: 760; letter-spacing: .075em; }
+.phase33-directory h1 { font-size: clamp(1.85rem, 4.5vw, 3.4rem); line-height: 1.12; letter-spacing: -.035em; color: var(--dir-ink); margin: 0 0 .75rem; }
+.phase33-directory h2 { font-size: clamp(1.3rem, 2.5vw, 1.65rem); line-height: 1.28; letter-spacing: -.01em; color: var(--dir-ink); }
+.phase33-directory p.subtitle { color: var(--dir-secondary); font-size: clamp(1rem, 2vw, 1.15rem); margin: .6rem 0 1.2rem; }
+.phase33-directory .phase33-arrival .phase18-hero { width: 100%; max-width: none; min-width: 0; margin: 0; }
+.phase33-directory .phase18-hero img { border-radius: var(--dir-radius); display:block; max-width: 100%; height: auto; }
+.phase33-directory .phase18-hero figcaption { color: var(--dir-secondary); }
+.phase33-search { margin-top: 1rem; }
+.phase33-search label { display:block; font-weight: 700; margin: 0 0 .35rem; }
+.phase33-directory .search-box { padding: .85rem 1rem; display:block; width:100%; max-width:none; min-height: 3.25rem; margin: 0; font: inherit; color: var(--dir-ink); background: var(--dir-card); border: 1px solid var(--dir-accent-strong); border-radius: .65rem; box-shadow: none; }
+.phase33-directory .search-box::placeholder { color: var(--dir-secondary); opacity: 1; }
+.phase33-search #searchStatus { margin: .35rem 0 0; min-height: 1.6rem; font-weight: 650; font-size: .95rem; }
+.phase33-jump { display:inline-flex; gap:.5rem; align-items:center; min-height: 2.75rem; font-weight: 660; }
+.phase33-directory .stats-bar { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .6rem; margin: .85rem 0 0; }
+.phase33-directory .stat-item { display:flex; align-items: baseline; flex-wrap:wrap; gap:.4rem .65rem; padding:.55rem .75rem; text-align:left; background: var(--dir-card); border: 1px solid var(--dir-border); border-radius: .65rem; font-size: .88rem; color: var(--dir-secondary); }
+.phase33-directory .stat-number { font-size: 1.1rem; color:var(--dir-accent); font-weight: 740; }
+.phase33-directory .phase18-disclosure { padding: .8rem 1rem; text-align:left; color:var(--dir-ink); background:var(--dir-soft); font-size:.93rem; border-radius: 0 .7rem .7rem 0; margin: var(--dir-gap) 0; }
+.phase33-directory .phase31-hubs, .phase33-directory .phase27-planning, .phase33-region .phase33-checklist, .phase33-region .phase33-evidence, .phase33-region .phase31-hub-nav {
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  background: var(--dir-card);
+  color: var(--dir-ink);
+  border: 1px solid var(--dir-border);
+  border-radius: var(--dir-radius);
+  margin: 0 0 var(--dir-gap);
+}
+.phase33-directory .phase31-hubs > strong { font-size: clamp(1.25rem,2.4vw,1.55rem); display:block; }
+.phase33-directory .phase31-hubs > p { color:var(--dir-secondary); margin:.35rem 0 .85rem; }
+.phase33-directory .phase31-hubs ul { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap: .7rem; margin:0; padding:0; }
+.phase33-directory .phase31-hubs a { min-height: 3.5rem; display:flex; gap:.5rem; justify-content:space-between; align-items:center; height:100%; padding: .7rem .8rem; font-weight: 700; background: var(--dir-soft); border:1px solid var(--dir-border); border-radius:.65rem; line-height:1.4; text-decoration:none; }
+.phase33-directory .phase31-hubs a:hover { text-decoration:underline; }
+.phase33-directory .phase18-regions:not(.phase31-hubs) { background: transparent; border: 0; padding:.35rem 0; margin: 0 0 var(--dir-gap); }
+.phase33-directory .phase18-regions:not(.phase31-hubs) ul { gap:.4rem; margin:.5rem 0 0; }
+.phase33-directory .phase18-regions:not(.phase31-hubs) a { display:inline-flex; align-items:center; min-height:2.75rem; padding:.35rem .7rem; background:var(--dir-card); border:1px solid var(--dir-border); border-radius:.45rem; text-decoration:none; font-size:.92rem; font-weight:620; }
+.phase33-directory .phase18-regions:not(.phase31-hubs) a:hover { text-decoration:underline; }
+.phase33-directory .phase27-planning h2 { margin:0 0 .6rem; font-size:clamp(1.25rem,2.4vw,1.55rem); }
+.phase33-directory .phase27-planning p { margin:.75rem 0; }
+.phase33-directory .phase27-planning p:last-child { margin-bottom:0; border-top:1px solid var(--dir-border); padding-top:.7rem; }
+.phase33-directory .phase27-byline { color:var(--dir-secondary); }
+.phase33-directory .post-grid { gap:.75rem; grid-template-columns: repeat(auto-fill,minmax(min(100%,16rem),1fr)); }
+.phase33-directory .phase18-region-heading { padding:.85rem 0 .35rem; margin:0; border-top:1px solid var(--dir-border); scroll-margin-block-start: 1rem; }
+.phase33-directory .post-card { min-height:3.75rem; padding:.75rem .9rem; background:var(--dir-card); border:1px solid var(--dir-border); border-radius:.75rem; color:var(--dir-ink); transition: background-color .15s ease, border-color .15s ease; }
+.phase33-directory .post-card:hover { border-color:var(--dir-accent); background:var(--dir-soft); transform:none; box-shadow:none; }
+.phase33-directory .post-num { flex:0 0 auto; background:var(--dir-soft); color:var(--dir-accent); min-width:2.6rem; font-size:.8rem; }
+.phase33-directory .post-title { min-width:0; font-size:1rem; font-weight:650; overflow-wrap:anywhere; }
+.phase33-directory .post-card:hover .post-title { text-decoration:underline; }
+.phase33-region > .phase31-breadcrumb { margin-bottom:var(--dir-gap); }
+.phase33-region .phase31-breadcrumb li { min-width:0; }
+.phase33-region .phase31-breadcrumb a { display:inline-flex; align-items: center; min-height:2.75rem; font-weight:650; }
+.phase33-region .phase33-intro > p:not(.phase33-kicker) { color:var(--dir-secondary); }
+.phase33-primary { display: inline-flex; min-height:2.75rem; align-items:center; justify-content:center; gap:.6rem; padding:.75rem 1.05rem; border-radius:.6rem; font-weight:720; text-decoration:none; border:1px solid var(--dir-accent); background:var(--dir-accent); }
+.phase33-directory .phase33-primary { color:#fff; }
+.phase33-primary:hover { background:var(--dir-accent-strong); text-decoration:underline; }
+.phase33-region .phase33-checklist { padding: clamp(1rem,2.5vw,1.5rem); }
+.phase33-region .phase33-checklist h2, .phase33-region .phase31-hub-nav h2 { margin:0 0 .7rem; }
+.phase33-region .phase33-checklist ul { margin:.5rem 0 0; padding-inline-start:1.25rem; }
+.phase33-region .phase33-checklist li + li { margin-top:.5rem; }
+.phase33-region #city-stories { scroll-margin-block-start:1rem; margin:1.5rem 0 .8rem; }
+.phase33-region .phase31-city-list { grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:.7rem; margin-bottom:1.5rem; }
+.phase33-region .phase31-city-list li { min-width:0; display:flex; flex-direction:column; justify-content:stretch; border:1px solid var(--dir-border); border-radius:.75rem; background:var(--dir-card); }
+.phase33-region .phase31-city-list a { display:flex; align-items:center; flex:1 1 auto; min-height:3.25rem; border:0; border-radius:.72rem; color:var(--dir-accent); background:transparent; padding:.75rem .85rem; font-weight:700; text-decoration:none; line-height:1.35; }
+.phase33-region .phase31-city-list a:hover { background:var(--dir-soft); text-decoration:underline; }
+.phase33-region .phase31-city-list small { display:block; align-self:flex-start; margin:0 .85rem .65rem; padding:.22rem .48rem; border-radius:.3rem; background:var(--dir-soft); color:var(--dir-secondary); font-size:.82rem; line-height:1.35; }
+.phase33-region .phase31-hub-nav ul { margin:0; gap:.4rem .75rem; }
+.phase33-region .phase31-hub-nav a { display:inline-flex; align-items:center; min-height:2.75rem; }
+@media (max-width:48rem) {
+  .phase33-directory .phase33-arrival { grid-template-columns:minmax(0,1fr); }
+  .phase33-directory .phase33-arrival .phase18-hero { max-width:36rem; }
+}
+@media (max-width:24rem) {
+  .phase33-directory .stats-bar { grid-template-columns:minmax(0,1fr); }
+  .phase33-directory .phase31-hubs ul { grid-template-columns:minmax(0,1fr); }
+}
+@media (prefers-reduced-motion:reduce) {
+  .phase33-directory * { transition:none !important; }
+}
