@@ -1,0 +1,1027 @@
+{
+  "phase": 35,
+  "base_commit": "46e39fb6700b14154234205bd504d079f5e69587",
+  "coworking_source_commit": "e912da3699b04a55cdb150f95090afe81c5b73ce",
+  "edited_at": "2027-01-02T12:02:59Z",
+  "selection": "16 already-linked source-covered cities with practical regional breadth (including Tokyo, New Delhi, Bangkok, São Paulo, Mexico City and Jakarta); 4 exact linked cities with existing companion gaps selected for new primary operator evidence (Lagos, Nagoya, Washington D.C., Busan). No companion changes; no inference for unmatched cities. Not a ranking-based selection.",
+  "scope": "Source pages are public operator claims; no onsite testing, guaranteed availability or access, current fee or transit-duration claim. Use direct sources and confirm date-specific terms.",
+  "pages": {
+    "001-matcha-maya-jakarta-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase19/jakarta.json",
+      "source_pack_sha256": "3b66c52fc8a6860347513536a19ea5d5553a15af719e79822a1727ee5faac721",
+      "venues": [
+        {
+          "name": "GoWork Galeon Square",
+          "url": "https://go-work.com/locations/jakarta-pusat/galeon-square",
+          "address": "Galeon Square, 9th Floor, Jl. M.H. Thamrin No. 10, Jakarta Pusat 10230",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Coworking Space in Thamrin Jakarta | GoWork Galeon Square",
+            "method": "direct HTTP HTML title/location"
+          }
+        },
+        {
+          "name": "GoWork Senayan City",
+          "url": "https://go-work.com/locations/jakarta-pusat/senayan-city",
+          "address": "Senayan City, Panin Tower, 15th Floor, Jl. Asia Afrika Lot 19, Jakarta Pusat 10270",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Coworking Space in Senayan City | GoWork Senayan City",
+            "method": "direct HTTP HTML title/location"
+          }
+        }
+      ],
+      "city": "Jakarta",
+      "country": "Indonesia",
+      "region": "Southeast Asia",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/jakarta-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/jakarta-coworking-guide.html",
+      "source_facts": [
+        "The GoWork listing identifies Galeon Square on level 9 on M.H. Thamrin and describes shared and dedicated workspace products. It does not establish a walk-in day pass.",
+        "GoWork identifies the Senayan City workspace in the Panin Tower on level 15, with flexible workspace enquiry options. A single-day seat still needs confirmation."
+      ],
+      "planning_tasks": [
+        "If your meeting is near M.H. Thamrin, shortlist Galeon Square first; if your destination is nearer Asia Afrika, start with Senayan City. Choose using the actual trip from your accommodation, not two supposedly interchangeable Jakarta addresses.",
+        "Ask which lobby or tower to use and whether reception needs your booking name or ID. Keep the Indonesian street address ready offline and leave extra time for the building entry process.",
+        "For a client presentation, ask whether a room can be reserved separately from a shared desk. Test screen sharing before the meeting; keep a copy of the presentation that works offline.",
+        "Quote the confirmed desk access in IDR, return transport, any room rental and meals. Compare the two totals using the planner, then protect one uninterrupted writing or delivery block before making a second appointment."
+      ]
+    },
+    "003-matcha-maya-tokyo-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase19/tokyo.json",
+      "source_pack_sha256": "55a667d06f5da7528ddd87e3fbcef9b7f792c4a9ca00d4ddacd21dfd7efab03b",
+      "venues": [
+        {
+          "name": "JustCo Shibuya Hikarie",
+          "url": "https://www.justcoglobal.com/en-jp/centre/justco-shibuya-hikarie/",
+          "address": "Shibuya Hikarie, 33rd fl, 2-21-1 Shibuya, Shibuya-ku, Tokyo 150-8510",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Flexible Workspace Shibuya Hikarie Tokyo | JustCo JustCo Shibuya Hikarie",
+            "method": "direct HTTP HTML title/location"
+          }
+        },
+        {
+          "name": "JP Tower",
+          "url": "https://www.executivecentre.com/office-space/jp-tower-tokyo/",
+          "address": "Level 11 & 14, JP Tower, 2-7-2 Marunouchi, Chiyoda-ku, Tokyo 100-7014, Japan",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Flexible Workspaces at JP Tower  -  The Executive Centre JP Tower",
+            "method": "direct HTTP HTML title/location"
+          }
+        }
+      ],
+      "city": "Tokyo",
+      "country": "Japan",
+      "region": "East Asia",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/tokyo-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/tokyo-coworking-guide.html",
+      "source_facts": [
+        "JustCo identifies its Shibuya Hikarie workspace on the 33rd floor and advertises day and monthly hot-desking options in the station-connected building.",
+        "The Executive Centre lists its JP Tower workspace in Marunouchi on levels 11 and 14, with on-demand coworking and meeting space. The conditions of a one-day booking need confirmation."
+      ],
+      "planning_tasks": [
+        "Choose Shibuya if your other tasks are there; use Marunouchi as the alternative if business meetings or your departure route make that more convenient. A reliable trip to the correct tower matters more than adding another stop for sightseeing.",
+        "Save the exact building name, floor and the operator’s entrance instructions. Check whether your booking includes elevator or reception procedures for visitors, and verify accessibility from platform to desk if needed.",
+        "If you need to record a voice note, separate silent writing from recording. Ask about permitted recording areas, booth duration and whether an enclosed room is included or charged separately.",
+        "Enter costs in JPY: actual day-access quote, return rail fare, room fees and food. Set a latest departure time before booking, then schedule confidential calls only after confirming room access."
+      ]
+    },
+    "004-matcha-maya-new-delhi-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase25/new-delhi.json",
+      "source_pack_sha256": "ec9812a05386301592e029b273b6d681544927996917f68e4667389f9fe1baa4",
+      "venues": [
+        {
+          "name": "WeWork Worldmark 6",
+          "url": "https://wework.co.in/delhi/aerocity/worldmark-6/",
+          "address": "3rd floor, Bharti Worldmark 6, Near IGI Airport, Aerocity, Delhi 110037, India",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "WeWork Worldmark 6, Aerocity, Delhi | WeWork India WeWork Worldmark 6",
+            "method": "direct HTTP HTML title/location"
+          }
+        },
+        {
+          "name": "WeWork Eldeco Centre",
+          "url": "https://wework.co.in/delhi/malviya-nagar/eldeco-centre/",
+          "address": "Eldeco Centre, Block A, Shivalik Colony, Malviya Nagar, Delhi 110017, India",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "WeWork Eldeco Centre, Malviya Nagar, Delhi | WeWork India WeWork Eldeco Centre",
+            "method": "direct HTTP HTML title/location"
+          }
+        }
+      ],
+      "city": "New Delhi",
+      "country": "India",
+      "region": "South Asia",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/new-delhi-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/new-delhi-coworking-guide.html",
+      "source_facts": [
+        "WeWork India identifies Worldmark 6 in Aerocity close to the airport and lists a day-pass desk product at that location.",
+        "Its Eldeco Centre page identifies the Malviya Nagar address and flexible coworking and office options. One-day eligibility is not established for that building."
+      ],
+      "planning_tasks": [
+        "Use the Aerocity option for a workday anchored around an airport-area appointment or departure. Consider Malviya Nagar if your accommodation and appointments are in that part of Delhi. Do not infer a quick trip between them; check the route yourself.",
+        "Ask if luggage can be stored, whether the visitor must register before arrival and how much time check-in takes. Plan when to stop working if a departure is time-sensitive.",
+        "For a long overseas client call, request a closed room, a power outlet and the permitted call length. Test your laptop charger and have mobile data available as a contingency.",
+        "Add the INR desk or office quote, any room charge and the actual transport cost to and from the address. Compare the all-in total against usable working hours before deciding between an airport-adjacent and neighborhood base."
+      ]
+    },
+    "013-matcha-maya-sao-paulo-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase19/sao-paulo.json",
+      "source_pack_sha256": "32a1e71f5e177071188cf34d4801f8650c0bf7b4033da1174b1abe9b6805ee55",
+      "venues": [
+        {
+          "name": "Paulista 1374",
+          "url": "https://www.wework.com/pt-BR/buildings/paulista-1374--sao-paulo",
+          "address": "Av. Paulista, 1374 Bela Vista São Paulo, SP 01310-100",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "Coworking Office Av. Paulista - 1374 Bela Vista | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "Paulista 2537",
+          "url": "https://www.wework.com/pt-BR/buildings/paulista-2537--sao-paulo",
+          "address": "Av. Paulista, 2537 Bela Vista São Paulo, SP 01310-100",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "Coworking Office Space in Cerqueira César | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "São Paulo",
+      "country": "Brazil",
+      "region": "South America",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/sao-paulo-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/sao-paulo-coworking-guide.html",
+      "source_facts": [
+        "WeWork lists Paulista 1374 in Bela Vista, with a daily coworking product, phone booths and meeting rooms described for the location.",
+        "The Paulista 2537 location page identifies another Avenida Paulista address in Cerqueira César, near Consolação, with daily workspace booking and meeting rooms. Date-specific entry and availability still need confirmation."
+      ],
+      "planning_tasks": [
+        "Both leads are on Avenida Paulista, but their street numbers are different. Pin the exact entrance from the chosen accommodation or meeting point. Do not count both as one building or assume the same services are included.",
+        "Ask for the floor, building reception requirements and any accessible route from your chosen transit stop. Check whether a visitor can leave for lunch and re-enter.",
+        "For an uninterrupted Portuguese or overseas-language client session, confirm the booth rules and whether your selected pass grants booth use. A meeting room is the fallback if private calls exceed the permitted short-call duration.",
+        "Build the BRL total from desk, room, return transport and lunch. If a membership is offered as an alternative, compare its true minimum commitment with the daily passes rather than a per-day marketing figure."
+      ]
+    },
+    "014-matcha-maya-bangkok-coworking-customer-journey.html": {
+      "source_kind": "prior_companion_guide_and_fresh_operator_publications",
+      "checked_date": "2027-01-02",
+      "source_pack_path": "bangkok-coworking-guide.html",
+      "source_pack_sha256": "7388634dd78fe3dff619c705fa960bdcf8367535b8721429bf37795badebcb85",
+      "venues": [
+        {
+          "name": "The Hive Thonglor",
+          "url": "https://thehive.com/thailand/",
+          "address": "46/9 Soi Sukhumvit 49, Wattana, Bangkok, Thailand",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Coworking & Private Offices in Thailand | the Hive Coworking & Office Space in Thailand",
+            "method": "direct HTTP HTML title/location"
+          }
+        },
+        {
+          "name": "WeWork T-One Building",
+          "url": "https://www.wework.com/buildings/t-one-building--bangkok",
+          "address": "8 Soi Sukhumvit 40, Bangkok 10110, Thailand",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "T-One Building - Office Space in Watthana Bangkok | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Bangkok",
+      "country": "Thailand",
+      "region": "Southeast Asia",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/bangkok-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/bangkok-coworking-guide.html",
+      "source_facts": [
+        "The Hive lists its Thonglor location at Piman 49 on Sukhumvit 49, with day hot-desking subject to confirmation and access during opening hours.",
+        "WeWork gives the T-One Building address on Sukhumvit 40 and describes a direct connection to Thong Lo BTS and coworking plus meeting rooms. Its location page does not establish an individual one-day desk option."
+      ],
+      "planning_tasks": [
+        "Start with the Hive if a confirmed one-day desk is your main requirement. Compare T-One if tower access and your BTS-based appointment route matter more, but obtain the appropriate short-stay product before treating it as a backup.",
+        "Check the exact Sukhumvit soi number, which side of the main road to approach, accessible access and the building floor. Keep the BTS route and return plan available before walking to reception.",
+        "If working later with a team overseas, confirm when a day visitor must leave; do not confuse member access with day-pass access. Ask about phone booths and reserve a meeting room if the call must remain private.",
+        "In THB, compare the final desk quote, room charges, BTS or other transit costs and meals. Keep a separate budget for an alternate workspace if the first operator has not confirmed the date."
+      ]
+    },
+    "015-matcha-maya-mexico-city-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase19/mexico-city.json",
+      "source_pack_sha256": "d772681cdcf37a4e8d1d91357c77acf7cc12612f4e185f7d14c9d226fc43e8a8",
+      "venues": [
+        {
+          "name": "Reforma Latino",
+          "url": "https://www.wework.com/buildings/reforma-latino--mexico-city--DIF",
+          "address": "Av. Paseo de la Reforma 296 Juárez, Cuauhtemoc Ciudad de México, CDMX 6600 (as operator displays)",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "Reforma Latino - Office Space in Mexico City | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "Reforma 26",
+          "url": "https://www.wework.com/buildings/reforma-26--mexico-city--DIF",
+          "address": "Paseo de la Reforma 26 Colonia Juárez, Delegación Cuauhtémoc Ciudad de México, CDMX 06600",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "Reforma 26 - Office Space in Juárez, Mexico City | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "region": "North & Central America",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/mexico-city-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/mexico-city-coworking-guide.html",
+      "source_facts": [
+        "WeWork’s Reforma Latino listing places the venue on Paseo de la Reforma 296 in Juárez and advertises pay-as-you-go workspace booked by day.",
+        "The Reforma 26 building page also lists day-booking coworking at a different street number on Paseo de la Reforma in Juárez."
+      ],
+      "planning_tasks": [
+        "These leads fit a Reforma-centered itinerary, not every Mexico City neighborhood. Compare your chosen accommodation and the actual meeting address against both pins before booking.",
+        "Share the building name, complete street number and local address format with a ride provider or guest. Ask reception how to register external meeting attendees and whether ID or an invitation is needed.",
+        "If you have alternating Spanish and English calls, test microphone and camera settings first. Confirm a booth limit and reserve an enclosed space for discussions involving client files or sensitive material.",
+        "Request the current MXN rate, applicable taxes and separate room fees. Compare desk plus round trip rather than choosing solely by advertised workspace price; schedule the second meeting only once your access and route are confirmed."
+      ]
+    },
+    "033-matcha-maya-london-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase20/london.json",
+      "source_pack_sha256": "81391ee6d226b61d719f4de40c43ae8098b2043452ab3edd71cc43a225f474e4",
+      "venues": [
+        {
+          "name": "10 York Road",
+          "url": "https://www.wework.com/en-GB/buildings/10-york-rd--london",
+          "address": "10 York Rd, London SE1 7ND, England, United Kingdom",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "10 York Road - Offices & Coworking in Waterloo | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "77 Leadenhall Street",
+          "url": "https://www.wework.com/buildings/77-leadenhall-street--london",
+          "address": "77 Leadenhall Street, London EC3A 3DE, England, United Kingdom",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "77 Leadenhall Street - City of London Office Space | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "London",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/london-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/london-coworking-guide.html",
+      "source_facts": [
+        "WeWork describes daily coworking and dedicated desks at 10 York Road, opposite Waterloo Station.",
+        "The 77 Leadenhall Street location in the City advertises a daily workspace product and meeting rooms."
+      ],
+      "planning_tasks": [
+        "Use York Road as a candidate if Waterloo or South Bank is central to your schedule; compare Leadenhall Street when appointments are in the City. A cheaper desk across town may be less useful if it breaks up the only quiet work block.",
+        "Ask for the check-in entrance, staffed reception hours and the booking reference required. Check the actual rail or walking route, not the operator’s approximate proximity to a station.",
+        "For a UK-to-US video meeting, convert the invite using the actual date rather than assuming a fixed difference all year. Ask whether a booked desk includes a suitable private space or a separately purchased room.",
+        "In GBP, include applicable taxes, the actual day quote, meeting-room slots and the outward and return fares. If a long meeting pushes beyond the access window, obtain written confirmation of room and departure arrangements."
+      ]
+    },
+    "036-matcha-maya-paris-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase20/paris.json",
+      "source_pack_sha256": "1ef9f62187c812e9f58180c5cd6bb4adbb6edc78171c8b9443ce9178aba38fd6",
+      "venues": [
+        {
+          "name": "198 Avenue De France",
+          "url": "https://www.wework.com/buildings/198-avenue-de-france--paris",
+          "address": "198 Avenue de France, 75013 Paris, France",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "198 Avenue de France - Coworking Space in Paris Rive Gauche | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "92 Av. des Champs-Élysées",
+          "url": "https://www.wework.com/buildings/92-av-des-champs-elysees--paris",
+          "address": "92 avenue des Champs-Élysées, 75008 Paris, France",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "92 Av. des Champs-Élysées Coworking Office Space | WeWork Paris",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Paris",
+      "country": "France",
+      "region": "Europe",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/paris-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/paris-coworking-guide.html",
+      "source_facts": [
+        "The 198 Avenue de France location in Paris Rive Gauche advertises daily desk booking.",
+        "The Champs-Élysées location at number 92 describes its shared offices and dedicated desks. Its listing does not confirm a single-day walk-in product."
+      ],
+      "planning_tasks": [
+        "Use the 13th-arrondissement address as a starting point for a day desk; consider the 8th-arrondissement address if your itinerary centers there and the operator confirms an appropriate short-term product. Do not equate a dedicated desk subscription with one-day access.",
+        "Save the full French address and confirm the building code, entrance and visitor registration procedure. Check accessibility for the route and workspace rather than assuming any building entrance is step-free.",
+        "Prepare a bilingual question about calls and private rooms: where can I take a confidential call, and how long can I remain there? Confirm whether you can join from your own laptop.",
+        "Ask for the EUR total including applicable taxes and meeting-room time. Enter the return trip and a lunch expense in the planner; compare the day-access offer against the real minimum commitment of any other plan."
+      ]
+    },
+    "084-matcha-maya-singapore-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase19/singapore.json",
+      "source_pack_sha256": "efd0d0a11c4182d89115e061992a033c7ade47e4551f576ecb00f3a910accab2",
+      "venues": [
+        {
+          "name": "JustCo 18 Cross Street",
+          "url": "https://www.justcoglobal.com/en-sg/centre/justco-18-cross/",
+          "address": "18 Cross Street, #02-101, Singapore 048423",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Office Space Rentals at 18 Cross Street Singapore | JustCo Coworking Space at JustCo 18 Cross Street",
+            "method": "direct HTTP HTML title/location"
+          }
+        },
+        {
+          "name": "JustCo Hong Leong Building",
+          "url": "https://www.justcoglobal.com/en-sg/centre/justco-hong-leong-building/",
+          "address": "16 Raffles Quay, #09-01, Singapore 048581",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Office Space Rentals at Hong Leong Building, Singapore | JustCo Coworking Space at JustCo Hong Leong Building",
+            "method": "direct HTTP HTML title/location"
+          }
+        }
+      ],
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Southeast Asia",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/singapore-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/singapore-coworking-guide.html",
+      "source_facts": [
+        "JustCo lists its 18 Cross Street centre in Chinatown with a single-day hot-desk option.",
+        "JustCo’s Hong Leong Building page gives the Raffles Quay address and separately advertises one-day access and monthly plans."
+      ],
+      "planning_tasks": [
+        "For a Chinatown-centered itinerary, start with Cross Street; if meetings are around Raffles Quay, compare the Hong Leong Building. Both have a named daily product, so the differentiators are your actual route, access conditions and call needs.",
+        "Record the unit number as well as the street address. Ask whether the lobby or street entrance is used for a first-time visitor, and whether you can re-enter after lunch.",
+        "If overlapping calls across Asia and Europe are planned, ask whether the single-day pass covers your exact booking interval and whether an enclosed room can be reserved in advance.",
+        "Enter SGD totals for the desk, room time, food and complete transport. Check that the displayed quote includes any applicable tax and booking fees, and count only productive hours permitted by your pass."
+      ]
+    },
+    "010-matcha-maya-seoul-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase20/seoul.json",
+      "source_pack_sha256": "7578ad445fa950afe3ab42c6a6c5830e3740b9b54f1f7e94b0780da401fdec25",
+      "venues": [
+        {
+          "name": "JustCo Concordian",
+          "url": "https://www.justcoglobal.com/en-kr/centre/justco-concordian/",
+          "address": "2–5F, Concordian Building, 76 Saemunan-ro, Jongno-gu, Seoul, South Korea",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Flexible Workspace in Concordian Seoul | JustCo JustCo Concordian",
+            "method": "direct HTTP HTML title/location"
+          }
+        },
+        {
+          "name": "JustCo Seoul Finance Center",
+          "url": "https://www.justcoglobal.com/en-kr/centre/justco-seoul-finance-center/",
+          "address": "3 & 8F, Seoul Finance Center, 136 Sejong-daero, Jung-gu, Seoul, South Korea",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Flexible Workspace Seoul Finance Center | JustCo JustCo Seoul Finance Center",
+            "method": "direct HTTP HTML title/location"
+          }
+        }
+      ],
+      "city": "Seoul",
+      "country": "South Korea",
+      "region": "East Asia",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/seoul-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/seoul-coworking-guide.html",
+      "source_facts": [
+        "The JustCo Concordian location records floors 2–5 at Saemunan-ro in Jongno-gu with both day and monthly hot-desk products.",
+        "The Seoul Finance Center listing identifies floors 3 and 8 at Sejong-daero in Jung-gu and also offers daily hot-desking."
+      ],
+      "planning_tasks": [
+        "Compare a Jongno and Jung-gu base against the actual addresses of your daytime appointments. Do not assume the two listings provide the same floor, seating or room rules simply because they share an operator.",
+        "Save the building and district names, including Korean text if the operator provides it, and check which elevator and reception handle arrivals. Confirm whether staff can help you with check-in in your preferred language.",
+        "A late meeting with partners in Europe needs its own time-window check. Ask whether day-pass holders can use a phone booth, extend the stay or purchase a private room; avoid relying on membership-only access.",
+        "Request a KRW quote for the correct date and room length, then add transit and meals. For a week of work, compare a set of confirmed daily bookings with the actual terms of any recurring plan."
+      ]
+    },
+    "076-matcha-maya-dubai-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase19/dubai.json",
+      "source_pack_sha256": "1c6ee222692d3d5de84d3c4a2e0c385e4117e589dd17a76064d12c4947a97f6c",
+      "venues": [
+        {
+          "name": "One Central",
+          "url": "https://www.wework.com/buildings/one-central--dubai",
+          "address": "8th and 9th Floor, The Offices 4, One Central Dubai World Trade Center Dubai, Dubai",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "One Central - Office Space in Dubai | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "Opera Grand Downtown",
+          "url": "https://thebureaubc.com/opera-grand-downtown/",
+          "address": "The Bureau Business Center, Opera Grand Building, Ground Floor, Sheikh Mohammed Bin Rashid Blvd, Downtown Dubai, UAE",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Opera Grand Downtown – The Bureau Business Center Opera Grand Downtown Opera Grand Downtown",
+            "method": "direct HTTP HTML title/location"
+          }
+        }
+      ],
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "region": "West & Central Asia",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/dubai-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/dubai-coworking-guide.html",
+      "source_facts": [
+        "WeWork’s One Central page identifies levels 8 and 9 of The Offices 4 at Dubai World Trade Center, and describes shared workspaces and meeting facilities. Individual day-pass access was not established.",
+        "The Bureau Business Center’s Opera Grand Downtown profile identifies its ground-floor workspace on Sheikh Mohammed Bin Rashid Boulevard and describes coworking. Individual daily terms still need confirmation."
+      ],
+      "planning_tasks": [
+        "For a convention-area meeting, ask about One Central first. For a Downtown-based appointment, investigate Opera Grand. Separate the building’s published location from the assumption that any visitor can buy a one-day seat.",
+        "Ask for reception hours on your chosen day, holiday changes, visitor or guest ID requirements, and the location of the actual entrance. Check the pedestrian approach and planned return trip yourself.",
+        "Before an evening international call, confirm both room availability and closing time for your own access product. If a private room cannot be confirmed, postpone confidential material rather than using a common lounge.",
+        "Add the AED desk or office quote, room hire, any tax or service fees, meals and transport. Require a date-specific quote for the two buildings instead of applying a generic Dubai day-pass average."
+      ]
+    },
+    "022-matcha-maya-new-york-city-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase20/new-york-city.json",
+      "source_pack_sha256": "69da45798e1df11e73639c0d17b54950b462e011f6d456eb5b9c32b2539a1e8d",
+      "venues": [
+        {
+          "name": "135 Madison Ave",
+          "url": "https://www.wework.com/buildings/135-madison-ave--new-york-city--NY",
+          "address": "135 Madison Ave New York, NY 10016",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "Madison Square Park Coworking Office Space - 135 Madison | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "199 Water St",
+          "url": "https://www.wework.com/buildings/199-water-st--new-york-city--NY",
+          "address": "199 Water Street New York, NY 10038",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "199 Water St - Coworking Space in Manhattan Financial District | WeWork 199 Water St",
+            "method": "direct HTTP HTML title/location"
+          }
+        }
+      ],
+      "city": "New York City",
+      "country": "United States",
+      "region": "North & Central America",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/new-york-city-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/new-york-city-coworking-guide.html",
+      "source_facts": [
+        "WeWork’s 135 Madison Avenue profile describes flexible desks, lounges and meeting rooms with a one-day booking option.",
+        "Its 199 Water Street location at One Seaport Plaza lists daily coworking in a separate downtown setting."
+      ],
+      "planning_tasks": [
+        "For appointments near Madison Avenue, shortlist the first venue; for a Financial District or Seaport itinerary, investigate Water Street. A downtown workspace need not be the best fit for errands farther north.",
+        "Ask about first-time building security, acceptable identification and guest sign-in. Save the exact street address and allow enough time for the return route.",
+        "Before a client presentation, verify desk-versus-room entitlements and screen-sharing equipment. If you have an early or late transatlantic call, confirm availability using the meeting date and local time rather than a standing offset.",
+        "Calculate USD desk and separately charged room costs, taxes, transit and meals. Compare the quote per usable work hour rather than simply the lower base price; keep your final delivery deadline clear."
+      ]
+    },
+    "021-matcha-maya-buenos-aires-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase19/buenos-aires.json",
+      "source_pack_sha256": "a303ac2f694562e0d431c93a5182489dc31fd5c4bf6373fb360fab10cc2c108a",
+      "venues": [
+        {
+          "name": "Corrientes 800",
+          "url": "https://www.wework.com/buildings/corrientes-800--buenos-aires",
+          "address": "Avenida Corrientes 800 Buenos Aires, Buenos Aires C1008",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "Corrientes 800 - Office Space Buenos Aires | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "Ing. Enrique Butty 275",
+          "url": "https://www.wework.com/buildings/ing-enrique-butty-275--buenos-aires",
+          "address": "Ing. Enrique Butty 275 Capital Federal Buenos Aires, Cdad. Autónoma de Buenos Aires C1001AFA",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "Ing. Enrique Butty - Office Space Buenos Aires | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "region": "South America",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/buenos-aires-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/buenos-aires-coworking-guide.html",
+      "source_facts": [
+        "WeWork’s Corrientes 800 listing identifies Torre Odeón and advertises a pay-as-you-go daily coworking product.",
+        "The Ing. Enrique Butty 275 location is in Torre Catalinas and also offers a day-booking product for shared workspace."
+      ],
+      "planning_tasks": [
+        "Choose a central Corrientes base if that fits your planned activities; compare Catalinas if your client meeting or accommodation is closer to that tower. Look up both entrances and travel paths for your own date.",
+        "Confirm visitor registration in Spanish or English, which building entrance to use and whether the day-pass user can bring an external guest. Verify what happens if you need to return after lunch.",
+        "Reserve time for your primary delivery task before social meetings. Request privacy for client discussions, and ask whether an enclosed room requires a separate booking or payment.",
+        "Request the final ARS quote and payment currency directly from the operator. Keep any bank or card conversion charge separate from the workspace price; add actual transport and room costs to the planner."
+      ]
+    },
+    "035-matcha-maya-rio-de-janeiro-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase19/rio-de-janeiro.json",
+      "source_pack_sha256": "fc600b97e6e785c35948f8c73286fea0eb5bc31eababd9c29f00bf798db1c83e",
+      "venues": [
+        {
+          "name": "Almirante Barroso 81",
+          "url": "https://www.wework.com/pt-BR/buildings/almirante-barroso-81--rio-de-janeiro",
+          "address": "Av. Alm.Barroso, 81 Centro Rio de Janeiro, RJ 20031-004",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "Carioca Office Space | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "Rio De Janeiro, Mourisco Botafogo",
+          "url": "https://www.regus.com/pt/br/230",
+          "address": "Praia de Botafogo, 501, Botafogo, Rio de Janeiro",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "JavaScript/challenge shell; not substantive page",
+            "source_title": "Espaço de Escritório, Coworking & Salas de Reunião no Edifício Mourisco (22250-040) | Regus",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "region": "South America",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/rio-de-janeiro-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/rio-de-janeiro-coworking-guide.html",
+      "source_facts": [
+        "The Almirante Barroso 81 location page in Centro advertises day access and lists meeting rooms.",
+        "Regus identifies its Mourisco Botafogo workspace at Praia de Botafogo 501, with daily coworking and dedicated desk products."
+      ],
+      "planning_tasks": [
+        "For a business appointment in Centro, investigate Almirante Barroso; if your planned day is around Botafogo, compare Mourisco. Do not choose solely by the city’s waterfront image or assume the venue is convenient from another district.",
+        "Record the Portuguese building name and entrance and check the round trip at your own arrival and departure times. Ask whether reception has a visitor identification requirement and how re-entry works.",
+        "For video calls, ask how private the available meeting area is, whether audio equipment can be used and whether the room is included with one-day access. Keep a personal hotspot contingency without assuming its speed.",
+        "Use the actual BRL desk and room quotes plus meals and return transit. If the selected route makes a short work session impractical, move the sightseeing block instead of compromising the client call."
+      ]
+    },
+    "093-matcha-maya-cape-town-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase20/cape-town.json",
+      "source_pack_sha256": "1669bbd5e91cfe54de0c1468826429a2225b4bd4abb1e831a6ec50cfca2fd11d",
+      "venues": [
+        {
+          "name": "Workshop17 Kloof Street",
+          "url": "https://www.workshop17.co.za/cpt-gardens-kloof",
+          "address": "32 Kloof Street, Gardens, Cape Town, 8000",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Serviced Office Space & Coworking Space Gardens - Kloof Street — Workshop17",
+            "method": "direct HTTP HTML title/location"
+          }
+        },
+        {
+          "name": "Workshop17 Watershed",
+          "url": "https://www.workshop17.co.za/va-waterfront",
+          "address": "Watershed, 17 Dock Road, V&A Waterfront, Cape Town, 8002",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "Serviced Office Space & Coworking Space Cape Town - V&A Waterfront — Workshop17",
+            "method": "direct HTTP HTML title/location"
+          }
+        }
+      ],
+      "city": "Cape Town",
+      "country": "South Africa",
+      "region": "Africa",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/cape-town-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/cape-town-coworking-guide.html",
+      "source_facts": [
+        "Workshop17 lists Kloof Street in Gardens and describes hot-desking, dedicated seats and meeting space through its membership products.",
+        "Its Watershed location at the V&A Waterfront on Dock Road also describes part-time or hot-desk memberships. Neither prior listing establishes a location-specific single-day tariff."
+      ],
+      "planning_tasks": [
+        "Compare a Gardens base with one centered on the Waterfront based on your chosen lodging and other appointments. If you need only a single workday, get written confirmation of short-term access rather than dividing a monthly price by working days.",
+        "Ask which entrance and staffed check-in times apply, whether the space is step-free, and if a booking allows re-entry. Check your return transport options independently.",
+        "For work that cannot tolerate interruptions, ask about the venue’s power contingency, availability of enclosed calls and whether your specific reservation includes that area. Keep your own offline copy of critical material.",
+        "Quote in ZAR: eligible access, call-room fee, round-trip transit and food. If both options require longer memberships, compare the whole commitment against the number of days you will actually use."
+      ]
+    },
+    "107-matcha-maya-sydney-coworking-customer-journey.html": {
+      "source_kind": "prior_verified_companion_pack",
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase20/sydney.json",
+      "source_pack_sha256": "4761e858ec1aaa40f2b305ecf60c3776ee33a88010894c278cbf76a943c31338",
+      "venues": [
+        {
+          "name": "333 George St",
+          "url": "https://www.wework.com/buildings/333-george-st--sydney--NSW",
+          "address": "333 George Street Level 13 Sydney, NSW 2000",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "333 George Street - Coworking Office | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "383 George St",
+          "url": "https://www.wework.com/buildings/383-george-st--sydney--NSW",
+          "address": "383 George Street Sydney, NSW 2000",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "383 George St Coworking Office Space | WeWork Sydney",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Sydney",
+      "country": "Australia",
+      "region": "Oceania",
+      "prior_companion_evidence": "sourced",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/sydney-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/sydney-coworking-guide.html",
+      "source_facts": [
+        "WeWork’s 333 George Street listing gives the Level 13 address and advertises daily workspace booking.",
+        "Its 383 George Street profile also offers a daily coworking product at a separate Sydney address."
+      ],
+      "planning_tasks": [
+        "Both candidates are on George Street. Mark the correct street number and the nearest suitable transit stop for your exact route; compare arrival procedures and room options rather than assuming both buildings are identical.",
+        "Ask for visitor entry details, the opening times associated with your pass and elevator access. Compare the round trip with planned meetings elsewhere in the city.",
+        "For an Australia-to-Europe meeting, enter the date and both local time zones into the planner, because the seasonal time difference can change. Confirm that the booked room and building access extend through the end of the meeting.",
+        "Use AUD final quotes inclusive of applicable taxes and separately paid room blocks, transport and lunch. Compare the alternatives by working time left before departure, and retain a copy of key files offline."
+      ]
+    },
+    "026-matcha-maya-lagos-coworking-customer-journey.html": {
+      "source_kind": "fresh_operator_publications",
+      "checked_date": "2027-01-02",
+      "source_pack_path": null,
+      "source_pack_sha256": null,
+      "venues": [
+        {
+          "name": "Regus Landmark House",
+          "url": "https://www.regus.com/en/ng/5765",
+          "address": "52–54 Isaac John Street, 2nd Floor, GRA-Ikeja, Lagos, Nigeria",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "JavaScript/challenge shell; not substantive page",
+            "source_title": "Office Space, Coworking & Meeting Rooms at Landmark House (100271) | Regus",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "Regus Mulliner Towers",
+          "url": "https://www.regus.com/en/ng/4038",
+          "address": "39 Alfred Rewane Road, 2nd floor, Lagos, Nigeria",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "JavaScript/challenge shell; not substantive page",
+            "source_title": "Office Space, Coworking & Meeting Rooms at Mulliner Towers (101233) | Regus",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Lagos",
+      "country": "Nigeria",
+      "region": "Africa",
+      "prior_companion_evidence": "gap",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/lagos-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/lagos-coworking-guide.html",
+      "source_facts": [
+        "Regus identifies Landmark House on Isaac John Street in GRA-Ikeja and provides a coworking day-pass booking route plus meeting rooms.",
+        "Its Mulliner Towers location page identifies Alfred Rewane Road in Ikoyi, advertises daily coworking and room bookings, and reserves its listed 24-hour access for private-office and dedicated cowork customers."
+      ],
+      "planning_tasks": [
+        "For a workday anchored around Ikeja, compare Landmark House with the route from your accommodation; for an appointment in Ikoyi, consider Mulliner Towers. Check current travel time yourself before choosing across different parts of Lagos.",
+        "Confirm the visitor entrance, floor, booking name and whether identification is required. Ask for the actual access interval; member hours are not interchangeable with day-pass hours.",
+        "Before a critical overseas meeting, ask about power continuity, backup connectivity and an enclosed room. Test your connection on arrival, if permitted, and have a way to complete essential tasks offline.",
+        "Request the actual NGN daily quote, room charge, taxes and transport for each option. Plan around usable work time rather than assuming a low membership comparison price is a true day rate."
+      ]
+    },
+    "049-matcha-maya-nagoya-coworking-customer-journey.html": {
+      "source_kind": "fresh_operator_publications",
+      "checked_date": "2027-01-02",
+      "source_pack_path": null,
+      "source_pack_sha256": null,
+      "venues": [
+        {
+          "name": "Spaces Hanaguruma Building North",
+          "url": "https://www.spacesworks.com/en/jp/5332",
+          "address": "5-chōme-4-14 Meieki, Hanaguruma Building North, 1–2F, Nakamura Ward, Nagoya",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "JavaScript/challenge shell; not substantive page",
+            "source_title": "Coworking, Offices, and Meeting Rooms at Hanaguruma Building North (450-0002) | Spaces",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "Regus Sakae Gas Building",
+          "url": "https://www.regus.com/en/jp/4346",
+          "address": "3-15-33 Sakae, 13F, Naka-ku, Nagoya, Aichi 460-0008, Japan",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "JavaScript/challenge shell; not substantive page",
+            "source_title": "Office Space, Coworking & Meeting Rooms at Sakae Gas Building (460-0008) | Regus",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Nagoya",
+      "country": "Japan",
+      "region": "East Asia",
+      "prior_companion_evidence": "gap",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/nagoya-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/nagoya-coworking-guide.html",
+      "source_facts": [
+        "The Spaces Hanaguruma Building North page places the workspace in Meieki, Nakamura Ward, and advertises day-pass coworking and bookable meeting rooms.",
+        "Regus’s Sakae Gas Building location identifies level 13 in Naka-ku and offers a cowork day-pass booking path; it distinguishes member-only round-the-clock access."
+      ],
+      "planning_tasks": [
+        "Favor Meieki if Nagoya Station is central to your trip; consider Sakae for meetings closer to that district. Verify your own route and final travel time rather than relying on a general station-proximity statement.",
+        "Save the Japanese building name and floor. Confirm what a day visitor needs to show, where to check in and how much time to allow if you are catching a train later.",
+        "Ask whether a separately booked meeting room supports your laptop and a reliable private conversation. Use the actual date in the planner for international calls, and finish them before the confirmed access window ends.",
+        "Ask for the JPY total, including tax, a call-room charge and transit. Compare the day-pass rate with any dedicated-desk rate only after checking the latter’s subscription commitment."
+      ]
+    },
+    "145-matcha-maya-washington-d-c-coworking-customer-journey.html": {
+      "source_kind": "fresh_operator_publications",
+      "checked_date": "2027-01-02",
+      "source_pack_path": null,
+      "source_pack_sha256": null,
+      "venues": [
+        {
+          "name": "WeWork 700 K Street NW",
+          "url": "https://www.wework.com/buildings/700-k-street-northwest--washington-DC",
+          "address": "700 K Street Northwest, Washington, DC 20001",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "700 K Street NW - Coworking Space in Washington DC | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        },
+        {
+          "name": "WeWork 200 Massachusetts Avenue NW",
+          "url": "https://www.wework.com/buildings/200-massachusetts-ave-nw--washington-DC",
+          "address": "200 Massachusetts Avenue Northwest, Washington, DC 20001",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "200 Massachusetts Ave NW - Coworking Space in East End DC | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "region": "North & Central America",
+      "prior_companion_evidence": "gap",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/washington-dc-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/washington-dc-coworking-guide.html",
+      "source_facts": [
+        "WeWork identifies its 700 K Street NW location in the Mount Vernon Square area, with daily coworking and meeting facilities.",
+        "The 200 Massachusetts Avenue NW location near Union Station and the East End also advertises day access."
+      ],
+      "planning_tasks": [
+        "For a convention-area itinerary, start with K Street; for meetings near Union Station or the East End, compare Massachusetts Avenue. Make the route decision around your real meeting location rather than a generalized downtown map.",
+        "Verify the precise NW street address, building entrance and visitor registration rules. If a guest will arrive separately, ask whether their name must appear on the meeting-room reservation.",
+        "For calls involving documents or client information, establish whether the chosen pass permits private rooms and how much room time costs. Use the actual date when converting overseas meeting times; avoid guessing daylight-saving offsets.",
+        "Budget in USD using the confirmed desk and room quote, applicable taxes, travel and meals. Leave a buffer between work and any time-sensitive external appointment."
+      ]
+    },
+    "146-matcha-maya-busan-coworking-customer-journey.html": {
+      "source_kind": "fresh_operator_publications",
+      "checked_date": "2027-01-02",
+      "source_pack_path": null,
+      "source_pack_sha256": null,
+      "venues": [
+        {
+          "name": "BASE21",
+          "url": "https://base21.space/",
+          "address": "513 Suyeong-ro, Suyeong-gu, Busan, South Korea",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 200,
+            "direct_http_outcome": "readable named location",
+            "source_title": "BASE21 - Coworking Space in Busan  ",
+            "method": "direct HTTP HTML title/location"
+          }
+        },
+        {
+          "name": "WeWork BIFC",
+          "url": "https://www.wework.com/buildings/bifc--busan",
+          "address": "11F, 133 Jeonpo-daero, Nam-gu, Busan, South Korea",
+          "link_check": {
+            "checked_date": "2027-01-02",
+            "direct_http_status": 403,
+            "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+            "source_title": "BIFC - Office Space in Nam-gu | WeWork",
+            "method": "web retrieval of primary operator page; location content crawled today"
+          }
+        }
+      ],
+      "city": "Busan",
+      "country": "South Korea",
+      "region": "East Asia",
+      "prior_companion_evidence": "gap",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/busan-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/busan-coworking-guide.html",
+      "source_facts": [
+        "BASE21 identifies its Suyeong-ro 513 workspace near Gwangalli, with short visits, day passes, dedicated desks and bookable meeting rooms.",
+        "The WeWork BIFC profile locates the workspace in Nam-gu at 133 Jeonpo-daero in the Munhyeon Financial District. It describes office and meeting products and monthly coworking access, not an established one-day pass."
+      ],
+      "planning_tasks": [
+        "For a day based around Gwangalli or Suyeong, start with BASE21. If appointments cluster around the finance district, enquire at BIFC about a suitable short-stay option. A membership advertised by the month is not a walk-in day ticket.",
+        "Check the operator’s current opening hours, unit number and access instructions, and save the Korean street address. Confirm the route from your accommodation and time to reach the next appointment.",
+        "If working with an external monitor, ask BASE21 whether the selected plan includes one and check your USB-C or other required connections. For confidential client discussions, confirm a reservable enclosed room rather than assuming the café area will be suitable.",
+        "Compare the actual KRW pass or room rate, tax or additional fees, and transport. Schedule work within the confirmed access interval; an evening call may require a different product or venue."
+      ]
+    }
+  },
+  "counts": {
+    "stories": 220,
+    "practical_upgrades": 20,
+    "new_direct_operator_links": 40,
+    "fresh_operator_references": 10,
+    "prior_pack_references": 30,
+    "prior_companion_sourced": 16,
+    "prior_companion_gap": 4,
+    "global_stories_with_direct_evidence_after": 40,
+    "companion_source_covered": 63,
+    "companion_source_gap": 24,
+    "unmatched_stories": 133,
+    "sitemap_urls": 230,
+    "updated_html": 30,
+    "updated_regions": 9
+  },
+  "changed_html": [
+    "001-matcha-maya-jakarta-coworking-customer-journey.html",
+    "003-matcha-maya-tokyo-coworking-customer-journey.html",
+    "004-matcha-maya-new-delhi-coworking-customer-journey.html",
+    "010-matcha-maya-seoul-coworking-customer-journey.html",
+    "013-matcha-maya-sao-paulo-coworking-customer-journey.html",
+    "014-matcha-maya-bangkok-coworking-customer-journey.html",
+    "015-matcha-maya-mexico-city-coworking-customer-journey.html",
+    "021-matcha-maya-buenos-aires-coworking-customer-journey.html",
+    "022-matcha-maya-new-york-city-coworking-customer-journey.html",
+    "026-matcha-maya-lagos-coworking-customer-journey.html",
+    "033-matcha-maya-london-coworking-customer-journey.html",
+    "035-matcha-maya-rio-de-janeiro-coworking-customer-journey.html",
+    "036-matcha-maya-paris-coworking-customer-journey.html",
+    "049-matcha-maya-nagoya-coworking-customer-journey.html",
+    "076-matcha-maya-dubai-coworking-customer-journey.html",
+    "084-matcha-maya-singapore-coworking-customer-journey.html",
+    "093-matcha-maya-cape-town-coworking-customer-journey.html",
+    "107-matcha-maya-sydney-coworking-customer-journey.html",
+    "145-matcha-maya-washington-d-c-coworking-customer-journey.html",
+    "146-matcha-maya-busan-coworking-customer-journey.html",
+    "index.html",
+    "regions/africa.html",
+    "regions/east-asia.html",
+    "regions/europe.html",
+    "regions/north-central-america.html",
+    "regions/oceania.html",
+    "regions/south-america.html",
+    "regions/south-asia.html",
+    "regions/southeast-asia.html",
+    "regions/west-central-asia.html"
+  ],
+  "link_check_summary": {
+    "sources": 40,
+    "direct_readable": 16,
+    "direct_http_403": 19,
+    "direct_200_noncontent_shell": 5,
+    "primary_page_web_fallback": 24,
+    "unresolved": 0,
+    "limitation": "Direct server access challenges are not visitor browser failures; evidence is from operator publications, not live booking or independently measured service. Prior-pack details are documented from exact source commit."
+  }
+}
