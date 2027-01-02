@@ -1,0 +1,537 @@
+{
+  "phase": 32,
+  "base_commit": "39b99289e83b87745ef1e77462e80a08ceed17d0",
+  "coworking_source_commit": "e912da3699b04a55cdb150f95090afe81c5b73ce",
+  "edited_at": "2027-01-02T10:55:09Z",
+  "counts": {
+    "stories": 220,
+    "exact_companion_matches": 87,
+    "source_covered_companion_matches_before": 43,
+    "source_covered_companion_matches_after": 63,
+    "remaining_source_gap_matches": 24,
+    "unmatched_stories": 133,
+    "new_direct_reference_boxes": 20,
+    "new_unique_operator_urls": 40,
+    "sitemap_urls": 230,
+    "modified_htmls": 29,
+    "modified_regional_hubs": 8
+  },
+  "regional_counts": {
+    "East Asia": {
+      "matched": 10,
+      "sourced_before": 5,
+      "sourced_after": 8,
+      "new_reference_boxes": 3
+    },
+    "South Asia": {
+      "matched": 8,
+      "sourced_before": 6,
+      "sourced_after": 8,
+      "new_reference_boxes": 2
+    },
+    "Southeast Asia": {
+      "matched": 7,
+      "sourced_before": 6,
+      "sourced_after": 6,
+      "new_reference_boxes": 0
+    },
+    "Africa": {
+      "matched": 14,
+      "sourced_before": 3,
+      "sourced_after": 6,
+      "new_reference_boxes": 3
+    },
+    "Europe": {
+      "matched": 14,
+      "sourced_before": 7,
+      "sourced_after": 11,
+      "new_reference_boxes": 4
+    },
+    "North & Central America": {
+      "matched": 13,
+      "sourced_before": 7,
+      "sourced_after": 11,
+      "new_reference_boxes": 4
+    },
+    "South America": {
+      "matched": 10,
+      "sourced_before": 6,
+      "sourced_after": 7,
+      "new_reference_boxes": 1
+    },
+    "West & Central Asia": {
+      "matched": 9,
+      "sourced_before": 2,
+      "sourced_after": 4,
+      "new_reference_boxes": 2
+    },
+    "Oceania": {
+      "matched": 2,
+      "sourced_before": 1,
+      "sourced_after": 2,
+      "new_reference_boxes": 1
+    }
+  },
+  "pages": {
+    "005-matcha-maya-shanghai-coworking-customer-journey.html": {
+      "city": "Shanghai",
+      "country": "China",
+      "region": "East Asia",
+      "slug": "shanghai",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/shanghai-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/shanghai-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/shanghai.json",
+      "source_pack_sha256": "3d644b13aead6ab5f5476b4f52e465c95916ac94d4022c93ed0d78a505faf995",
+      "operator_sources": [
+        {
+          "name": "WeWork Shanghai Plaza",
+          "url": "https://www.wework.cn/en-US/building/shanghai-plaza/"
+        },
+        {
+          "name": "WeWork 696 Weihai Lu",
+          "url": "https://www.wework.cn/en-US/building/weihailu/"
+        }
+      ]
+    },
+    "006-matcha-maya-guangzhou-coworking-customer-journey.html": {
+      "city": "Guangzhou",
+      "country": "China",
+      "region": "East Asia",
+      "slug": "guangzhou",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/guangzhou-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/guangzhou-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/guangzhou.json",
+      "source_pack_sha256": "c111c3eda8d1103ce349968f1c76be27c44a696f2f8fd8a7c97a3424ec5b662b",
+      "operator_sources": [
+        {
+          "name": "WeWork NEO Metropolis",
+          "url": "https://www.wework.cn/en-US/building/neo-metropolis/"
+        },
+        {
+          "name": "WeWork Yuexiu Financial Building",
+          "url": "https://www.wework.cn/en-US/building/yuexiujinrong/"
+        }
+      ]
+    },
+    "016-matcha-maya-beijing-coworking-customer-journey.html": {
+      "city": "Beijing",
+      "country": "China",
+      "region": "East Asia",
+      "slug": "beijing",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/beijing-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/beijing-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/beijing.json",
+      "source_pack_sha256": "686dc66ff57da2ca6266cadd49ba172db6bc02c6188df5e8c02686dc70c14b0e",
+      "operator_sources": [
+        {
+          "name": "WeWork Pacific Century Place",
+          "url": "https://www.wework.cn/en-US/building/yingkezhongxin/"
+        },
+        {
+          "name": "WeWork Wangjing International Business Center",
+          "url": "https://www.wework.cn/en-US/building/wangjingjie/"
+        }
+      ]
+    },
+    "009-matcha-maya-kolkata-coworking-customer-journey.html": {
+      "city": "Kolkata",
+      "country": "India",
+      "region": "South Asia",
+      "slug": "kolkata",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/kolkata-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/kolkata-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/kolkata.json",
+      "source_pack_sha256": "a71cddc04e717e71d640f022a63e7dc61fccf943325a49f31c934b4ebe04f970",
+      "operator_sources": [
+        {
+          "name": "Blob Coworking",
+          "url": "https://beatblob.com/daypass"
+        },
+        {
+          "name": "Regus RDB Boulevard 5F",
+          "url": "https://www.regus.com/en/in/4949"
+        }
+      ]
+    },
+    "037-matcha-maya-hyderabad-coworking-customer-journey.html": {
+      "city": "Hyderabad",
+      "country": "India",
+      "region": "South Asia",
+      "slug": "hyderabad",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/hyderabad-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/hyderabad-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/hyderabad.json",
+      "source_pack_sha256": "88f65b15029c1eba98a111a3bccf95eb50029459699767c392f1efa896ddae50",
+      "operator_sources": [
+        {
+          "name": "WeWork Phoenix H10",
+          "url": "https://wework.co.in/hyderabad/hitec-city/phoenix-h10/"
+        },
+        {
+          "name": "WeWork Raheja Mindspace",
+          "url": "https://wework.co.in/hyderabad/madhapur/raheja-mindspace/"
+        }
+      ]
+    },
+    "031-matcha-maya-bogota-coworking-customer-journey.html": {
+      "city": "Bogotá",
+      "country": "Colombia",
+      "region": "South America",
+      "slug": "bogota",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/bogota-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/bogota-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/bogota.json",
+      "source_pack_sha256": "3485936c8029d25bb6108220b544a40079b320e041567c7bf6b5337eb14278a6",
+      "operator_sources": [
+        {
+          "name": "Calle 26 #92-32",
+          "url": "https://www.wework.com/buildings/calle-26-92-32--bogota"
+        },
+        {
+          "name": "Calle 81 #11-08",
+          "url": "https://www.wework.com/buildings/calle-81-11-08--bogota"
+        }
+      ]
+    },
+    "108-matcha-maya-guadalajara-coworking-customer-journey.html": {
+      "city": "Guadalajara",
+      "country": "Mexico",
+      "region": "North & Central America",
+      "slug": "guadalajara",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/guadalajara-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/guadalajara-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/guadalajara.json",
+      "source_pack_sha256": "066d5ad76d52f05532436cc2e9d72911f76c95fbbb48cfdfe1075cdb09f2cc3b",
+      "operator_sources": [
+        {
+          "name": "Midtown Jalisco",
+          "url": "https://www.wework.com/buildings/midtown-jalisco--guadalajara"
+        },
+        {
+          "name": "Avenida de las Américas 1254",
+          "url": "https://www.wework.com/buildings/avenida-de-las-americas-1254--guadalajara"
+        }
+      ]
+    },
+    "116-matcha-maya-monterrey-coworking-customer-journey.html": {
+      "city": "Monterrey",
+      "country": "Mexico",
+      "region": "North & Central America",
+      "slug": "monterrey",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/monterrey-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/monterrey-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/monterrey.json",
+      "source_pack_sha256": "502a2b481f88d8b5498ae8257c751c9abda615769cd87ca5decf5a77ff3692c4",
+      "operator_sources": [
+        {
+          "name": "Calle Washington 1400",
+          "url": "https://www.wework.com/buildings/calle-washington-1400--monterrey"
+        },
+        {
+          "name": "Avenida Constitución 2050",
+          "url": "https://www.wework.com/buildings/avenida-constitucion-2050--monterrey"
+        }
+      ]
+    },
+    "115-matcha-maya-houston-coworking-customer-journey.html": {
+      "city": "Houston",
+      "country": "United States",
+      "region": "North & Central America",
+      "slug": "houston",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/houston-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/houston-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/houston.json",
+      "source_pack_sha256": "28c031545df677966de25e0c894ae48aebde044bdc53961636ed791a06003d94",
+      "operator_sources": [
+        {
+          "name": "Galleria Office Tower I",
+          "url": "https://www.wework.com/buildings/galleria-office-tower-i--houston--TX"
+        },
+        {
+          "name": "The Cannon Downtown Houston",
+          "url": "https://www.thecannon.com/downtown-houston"
+        }
+      ]
+    },
+    "170-matcha-maya-miami-coworking-customer-journey.html": {
+      "city": "Miami",
+      "country": "United States",
+      "region": "North & Central America",
+      "slug": "miami",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/miami-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/miami-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/miami.json",
+      "source_pack_sha256": "9667568283045819f1a91220cf7d45d03261768c46f2e3226ce8ce1050d67584",
+      "operator_sources": [
+        {
+          "name": "Brickell City Centre",
+          "url": "https://www.wework.com/buildings/brickell-city-centre--miami--FL"
+        },
+        {
+          "name": "Wynwood Garage",
+          "url": "https://www.wework.com/buildings/wynwood-garage--miami--FL"
+        }
+      ]
+    },
+    "007-matcha-maya-cairo-coworking-customer-journey.html": {
+      "city": "Cairo",
+      "country": "Egypt",
+      "region": "Africa",
+      "slug": "cairo",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/cairo-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/cairo-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/cairo.json",
+      "source_pack_sha256": "487d3f7a335a06340a9e1a4c9e6a25df1e7f43e3629ea8f1cb77fab3dd99612b",
+      "operator_sources": [
+        {
+          "name": "Consoleya Downtown Cairo",
+          "url": "https://consoleya.com/workspaces"
+        },
+        {
+          "name": "New Cube Coworking",
+          "url": "https://www.newcubecoworking.com/shared-space"
+        }
+      ]
+    },
+    "052-matcha-maya-riyadh-coworking-customer-journey.html": {
+      "city": "Riyadh",
+      "country": "Saudi Arabia",
+      "region": "West & Central Asia",
+      "slug": "riyadh",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/riyadh-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/riyadh-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/riyadh.json",
+      "source_pack_sha256": "5fde9af25dbbcc39863485c78c099e365b3d94acdd26b6be28fce85934ee3f93",
+      "operator_sources": [
+        {
+          "name": "The Space Alia Plaza",
+          "url": "https://the-space.me/alia-plaza"
+        },
+        {
+          "name": "Servcorp Al Akaria Plaza",
+          "url": "https://www.servcorp.com.sa/en/coworking/locations/riyadh/al-akaria-plaza/"
+        }
+      ]
+    },
+    "100-matcha-maya-jeddah-coworking-customer-journey.html": {
+      "city": "Jeddah",
+      "country": "Saudi Arabia",
+      "region": "West & Central Asia",
+      "slug": "jeddah",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/jeddah-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/jeddah-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/jeddah.json",
+      "source_pack_sha256": "b40d3c384952b0f278f2d596722664b79e0d1c89b9013226483b08634ba78a85",
+      "operator_sources": [
+        {
+          "name": "The Space Tasheel",
+          "url": "https://the-space.me/tasheel"
+        },
+        {
+          "name": "Servcorp Al Murjanah Tower",
+          "url": "https://www.servcorp.com.sa/en/coworking/locations/jeddah/al-murjanah-tower/"
+        }
+      ]
+    },
+    "050-matcha-maya-johannesburg-coworking-customer-journey.html": {
+      "city": "Johannesburg",
+      "country": "South Africa",
+      "region": "Africa",
+      "slug": "johannesburg",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/johannesburg-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/johannesburg-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/johannesburg.json",
+      "source_pack_sha256": "d2ee1e2b583f5b5f5abdfc682e46dedeaaf645b7c777bdb221cab4d674024954",
+      "operator_sources": [
+        {
+          "name": "Workshop17 Firestation",
+          "url": "https://www.workshop17.co.za/firestation"
+        },
+        {
+          "name": "Workshop17 Hyde Park Corner",
+          "url": "https://www.workshop17.co.za/hyde-park-corner"
+        }
+      ]
+    },
+    "094-matcha-maya-casablanca-coworking-customer-journey.html": {
+      "city": "Casablanca",
+      "country": "Morocco",
+      "region": "Africa",
+      "slug": "casablanca",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/casablanca-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/casablanca-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/casablanca.json",
+      "source_pack_sha256": "a70b50fc6392fc741d630378c188ca97086a18b69285d5c87c663efac2adca0d",
+      "operator_sources": [
+        {
+          "name": "Commons Zerktouni",
+          "url": "https://www.commons.work/casablanca/zerktouni"
+        },
+        {
+          "name": "Mow Coworking",
+          "url": "https://mow.ma/book-a-tour/"
+        }
+      ]
+    },
+    "191-matcha-maya-birmingham-coworking-customer-journey.html": {
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "slug": "birmingham",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/birmingham-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/birmingham-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/birmingham.json",
+      "source_pack_sha256": "be1958012c285f27030aebda2ad40c919570236711e85a405597870f7912af18",
+      "operator_sources": [
+        {
+          "name": "The Jointworks",
+          "url": "https://thejointworks.com/workspaces/"
+        },
+        {
+          "name": "10X at 10 Brindleyplace",
+          "url": "https://www.spacemade.co/locations/birmingham/10x-at-10-brindleyplace/"
+        }
+      ]
+    },
+    "196-matcha-maya-manchester-coworking-customer-journey.html": {
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "slug": "manchester",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/manchester-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/manchester-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/manchester.json",
+      "source_pack_sha256": "a7768239d265c7e2997ff327433871dcce864ba9ff153162d45bbdc2547f9c60",
+      "operator_sources": [
+        {
+          "name": "WeWork 1 St Peter’s Square",
+          "url": "https://www.wework.com/en-GB/buildings/one-st-peter-s-square--manchester"
+        },
+        {
+          "name": "WeWork Dalton Place",
+          "url": "https://www.wework.com/buildings/dalton-place--manchester"
+        }
+      ]
+    },
+    "194-matcha-maya-milan-coworking-customer-journey.html": {
+      "city": "Milan",
+      "country": "Italy",
+      "region": "Europe",
+      "slug": "milan",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/milan-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/milan-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/milan.json",
+      "source_pack_sha256": "70605dd1b395df1b61d250cb7819474e7a79d062d54b8a956ffb82db367519f6",
+      "operator_sources": [
+        {
+          "name": "YoRoom Isola",
+          "url": "https://yoroom.it/en/soluzione/daily-coworking/"
+        },
+        {
+          "name": "WAO Isola",
+          "url": "https://waospaces.it/coworking/en/locations/isola"
+        }
+      ]
+    },
+    "183-matcha-maya-essen-coworking-customer-journey.html": {
+      "city": "Essen",
+      "country": "Germany",
+      "region": "Europe",
+      "slug": "essen",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/essen-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/essen-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/essen.json",
+      "source_pack_sha256": "00467053b041109600e6a1135d296276b1939b90240a3353668474444028ee5f",
+      "operator_sources": [
+        {
+          "name": "Rivvers Essen-Lindenallee",
+          "url": "https://rivvers.de/essen/coworking-space-essen-lindenallee/"
+        },
+        {
+          "name": "Rivvers Essen-Rüttenscheid",
+          "url": "https://rivvers.de/essen/coworking-space-essen-ruettenscheid/"
+        }
+      ]
+    },
+    "127-matcha-maya-melbourne-coworking-customer-journey.html": {
+      "city": "Melbourne",
+      "country": "Australia",
+      "region": "Oceania",
+      "slug": "melbourne",
+      "coworking_url": "https://dawidmillenium-design.github.io/coworking/melbourne-coworking-guide.html",
+      "planner_url": "https://dawidmillenium-design.github.io/matcha-maya-blog/melbourne-coworking-guide.html",
+      "prior_evidence_flag": "gap",
+      "current_evidence_flag": "sourced",
+      "source_checked": "2027-01-02",
+      "source_pack": ".github/venue-source-packs/phase29/melbourne.json",
+      "source_pack_sha256": "0b44134414c934633d0c7440fd82c3308cd8896e2c7a9b78284ef709571e0d55",
+      "operator_sources": [
+        {
+          "name": "WeWork 120 Spencer Street",
+          "url": "https://www.wework.com/en-GB/buildings/120-spencer-st--melbourne"
+        },
+        {
+          "name": "WeWork 222 Exhibition Street",
+          "url": "https://www.wework.com/buildings/222-exhibition-st--melbourne"
+        }
+      ]
+    }
+  }
+}
